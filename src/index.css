@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+body{
+  @apply bg-no-repeat bg-cover bg-center min-h-screen;
+  background-color: bisque;
+  color: #ffff;
+  
+}
+
+@media print {
+  /* Hide everything by default when printing */
+  body * {
+    visibility: hidden;
+  }
+
+  /* Show only the QR print container */
+  #qr-print-area, #qr-print-area * {
+    visibility: visible;
+  }
+
+  /* Position it nicely */
+  #qr-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    padding-top: 50px;
+  }
+}
